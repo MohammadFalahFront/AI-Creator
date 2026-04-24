@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="../../Styling/all.min.css" />
+    <title>AI Creator</title>
+  </head>
+  <body>
+    <!-- make header -->
+    <header>
+      <nav>
+        <div class="content">
+          <div class="pages-aside">
+            <i class="fa-solid fa-bars" style="color: #005eff"></i>
+          </div>
+          <div class="log-in">log in</div>
+          <div class="pages-main">
+            <ul>
+              <li><a href="../../index.html" class="on">Home</a></li>
+              <li><a href="#">About me</a></li>
+              <li><a href="#">Add comment</a></li>
+            </ul>
+          </div>
+          <div class="logo-web">
+            <img src="../../img/logo.png" alt="AI Creator" width="80px" />
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- make main contaner -->
+    <div class="main-container">
+      <aside>
+        <h2>Our services</h2>
+        <div class="services">
+          <div>
+            <a href="#">
+              <i class="fa-solid fa-feather-pointed"></i>
+              Make a text
+            </a>
+          </div>
+          <div>
+            <a href="#">
+              <i class="fa-solid fa-images"></i>
+              Make a img
+            </a>
+          </div>
+          <div>
+            <a href="#">
+              <i class="fa-brands fa-rocketchat"></i>
+              Talk to AI Creator
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="chat-area">
+        <div class="headerChat">
+          <h1>AI Creator</h1>
+        </div>
+
+        <div class="chat-container">
+          <div class="chat-messages" id="chat-messages">
+            <!-- الرسائل تظهر هنا -->
+            <div class="message ai-message">
+              <div class="message-sender">AI Creator</div>
+              <div class="message-content" id="reply">
+                مرحباً! أنا مساعدك الذكي. كيف يمكنني مساعدك في كتابة مقالك ؟
+              </div>
+            </div>
+          </div>
+
+          <div class="input-area">
+            <input
+              type="text"
+              id="user-input"
+              placeholder="Write the topic of the article"
+              autofocus
+            />
+            <button id="send-button">send</button>
+          </div>
+        </div>
+      </div>
+      <footer>
+        &copy; 2025 AI Creator Website. All rights reserved. | Designed by
+        <a href="https://github.com/MohammadFalahFront" target="_blank"
+          >Mohammad Falah</a
+        >
+      </footer>
+      <div class="bubbles"></div>
+    </div>
+    <script src="./article.js"></script>
+  </body>
+</html>
